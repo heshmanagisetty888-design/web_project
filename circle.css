@@ -1,0 +1,84 @@
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(90deg,purple,lightcoral,pink);
+  
+  font-family:Arial, sans-serif;
+}
+
+.circle-container{
+  position:relative;
+  width:600px;
+  height:600px;
+  border-radius:50%;
+  background:#fafafa;
+}
+
+/* CENTER LOGO */
+.center{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  width:120px;
+  height:120px;
+  background:white;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  box-shadow:0 0 20px rgba(0,0,0,0.15);
+}
+
+.center img{
+  width:180px;
+  height: 190px;
+}
+
+/* ITEMS */
+.item{
+  position:absolute;
+  width:160px;
+  text-align:center;
+}
+
+.item img{
+  width:90px;
+  height: 120px;
+  margin-bottom:9px;
+}
+
+.item p{
+  font-size:13px;
+}
+
+/* POSITIONING (CIRCLE) */
+.item1 { top:10px; left:250px; }
+.item2 { top:80px; right:80px; }
+.item3 { top:200px; right:10px; }
+/* .item4 { bottom:200px; right:10px; } */
+.item5 { bottom:80px; right:80px; }
+.item6 { bottom:10px; left:250px; }
+.item7 { bottom:80px; left:80px; }
+.item8 { bottom:200px; left:10px; }
+.item9 { top:200px; left:10px; }
+.item10{ top:80px; left:80px; }
+.item11{ top:200px; left:250px; }
+
+/* DOTTED LINES */
+.circle-container::before{
+  content:"";
+  position:absolute;
+  inset:50%;
+  width:1px;
+  height:1px;
+}
+img{
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+}
+

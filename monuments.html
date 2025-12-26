@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Famous Monuments</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .monument-card{
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.25);
+  box-shadow: 0 25px 40px rgba(0,0,0,0.2);
+}
+.monument-card{
+  transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+
+.monument-card:hover{
+  transform: translateY(-12px);
+  box-shadow: 0 40px 60px rgba(0,0,0,0.25);
+}
+.monument-card{
+  position:relative;
+  overflow:hidden;
+}
+
+.monument-card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:15px;
+  background:linear-gradient(120deg,#ff9933,#ffffff,#138808);
+  opacity:0;
+  transition:opacity 0.6s ease;
+  z-index:-1;
+}
+
+.monument-card:hover::before{
+  opacity:1;
+}
+.card-content{
+  opacity:0;
+  transform: translateY(20px);
+  transition: all 0.8s ease;
+}
+
+.monument-card:hover .card-content{
+  opacity:1;
+  transform: translateY(0);
+}
+.reveal{
+  opacity:0;
+  transform: scale(0.95);
+  transition: all 0.9s ease;
+}
+
+.reveal.active{
+  opacity:1;
+  transform: scale(1);
+}
+
+</style>
+</head>
+<body>
+<nav class="navbar"> <a href="index.html">⬅ Back</a>
+<ul class="nav-links">
+    
+<li><a href="index.html">Home</a></li>
+<li><a href="culture.html">Culture</a></li>
+<li><a href="monuments.html">Monuments</a></li>
+<li><a href="virtual.html">Virtual Tours</a></li>
+<li><a href="timeline.html">Timeline</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="community.html">Community</a></li>
+</ul>
+</nav> </nav>
+<section class="page">
+<h1 class="fade-in" style="text-align: center;">Famous Monuments</h1><br>
+<div class="monument-card" align="center"><img height="300px" width="500px" src="images/taj mahal.avif" /><h3>Taj Mahal</h3></div>
+<div class="monument-card" align="center"><img height="300px" width="500px" src="images/qutib.jpg" /><h3>Qutub Minar</h3></div>
+<div class="monument-card" align="center"><img height="300px" width="500px" src="images/Red fort.avif" /><h3>Red Fort</h3></div>
+</section>
+<section class="content-section" align="center">
+  <h2>Architectural Wonders of India</h2>
+  <p>
+    India is home to some of the most magnificent monuments in the world that represent 
+    its glorious past and architectural excellence.
+  </p>
+
+  <p>
+    Monuments such as the Taj Mahal, Qutub Minar, Red Fort, and Hampi showcase a blend of 
+    artistic beauty, engineering skill, and historical importance.
+  </p>
+
+  <p>
+    These monuments not only attract tourists but also preserve the stories of dynasties,
+    cultures, and civilizations that shaped the nation.
+  </p>
+</section>
+
+</body>
+</html>
+
